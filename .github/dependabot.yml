@@ -1,8 +1,10 @@
-# Keeps the SHA-pinned actions in .github/workflows/publish.yml current.
+# Keeps the SHA-pinned actions in .github/workflows/ current.
 # Minor/patch bumps come as one weekly PR; majors stay separate. Version
 # updates wait a week after a release (`cooldown`), since a compromised
 # release is usually caught and pulled within days; security updates do
-# not wait.
+# not wait. Patch-level security fixes come as one PR; minor and major ones
+# come one PR each. This file decides that grouping: the repository's
+# "Grouped security updates" setting only affects ecosystems it doesn't list.
 version: 2
 updates:
   - package-ecosystem: "github-actions"
@@ -19,3 +21,6 @@ updates:
     groups:
       actions-minor-patch:
         update-types: ["minor", "patch"]
+      actions-security-patch:
+        applies-to: security-updates
+        update-types: ["patch"]
