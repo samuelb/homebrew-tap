@@ -28,6 +28,10 @@ on:
         description: "Token with write access to this repo (the caller's default GITHUB_TOKEN can't push here)"
         required: true
 
+# GITHUB_TOKEN goes unused: checkout and push use tap_token, and
+# download-artifact reads this run's artifacts with the runner's own token.
+permissions: {}
+
 jobs:
   publish:
     name: Publish tap files
@@ -45,6 +49,7 @@ jobs:
           # Explicit: inside a reusable workflow, github.repository (the
           # default) is the *caller's* repo, not this one.
           repository: samuelb/homebrew-tap
+          # Credentials stay persisted: the last step pushes with them.
           token: ${{ secrets.tap_token }}
           path: tap
 
