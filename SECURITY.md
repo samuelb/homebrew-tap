@@ -10,7 +10,8 @@ There are no releases. Only what's on `main` is supported, and fixes land there.
 ## Reporting a vulnerability
 
 A vulnerability in the packaged software itself goes to that software's repository:
-[samuelb/somad](https://github.com/samuelb/somad), [samuelb/whirr](https://github.com/samuelb/whirr) or
+[samuelb/cassetty](https://github.com/samuelb/cassetty), [samuelb/somad](https://github.com/samuelb/somad),
+[samuelb/whirr](https://github.com/samuelb/whirr) or
 [samuelb/pam_tid_look](https://github.com/samuelb/pam_tid_look).
 
 Report suspected vulnerabilities in the formulae, the cask or the publish workflow privately: open this

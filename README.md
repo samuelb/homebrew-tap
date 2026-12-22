@@ -43,3 +43,24 @@ Upgrade with `brew upgrade somad`, uninstall with `brew uninstall somad`.
 `Formula/somad.rb` is updated automatically by the
 [Somad release workflow](https://github.com/samuelb/somad/blob/main/.github/workflows/release.yml)
 on every tagged release — no manual edits needed.
+
+## [Cassetty](https://github.com/samuelb/cassetty)
+
+A cassette deck music player for the terminal.
+
+```bash
+brew install samuelb/tap/cassetty
+```
+
+That is shorthand for:
+
+```bash
+brew tap samuelb/tap
+brew install cassetty
+```
+
+Upgrade with `brew upgrade cassetty`, uninstall with `brew uninstall cassetty`.
+
+`Formula/cassetty.rb` is updated automatically by the
+[Cassetty release workflow](https://github.com/samuelb/cassetty/blob/main/.github/workflows/release.yml)
+on every tagged release — no manual edits needed.
