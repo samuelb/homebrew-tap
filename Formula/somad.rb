@@ -1,23 +1,23 @@
 class Somad < Formula
   desc "Client for streaming SomaFM radio channels"
   homepage "https://github.com/samuelb/somad"
-  version "0.20.0"
+  version "0.20.1"
   license "MIT"
 
   on_macos do
     url "https://github.com/samuelb/somad/releases/download/v#{version}/soma_darwin_universal"
     # Release automation replaces this placeholder with the published checksum.
-    sha256 "bdded3669bb90e1870b84a023ee4575ab4261632663b7487607a0b3b374dca71"
+    sha256 "552357b99e1fbf78dc9553d0f79b36e56033d2ba15387e66c0ef306e53f36dba"
   end
 
   on_linux do
     on_arm do
       url "https://github.com/samuelb/somad/releases/download/v#{version}/soma_linux_arm64"
-      sha256 "5176767920d05d882923d48f080892fc64bd970c570b50d6648d59fd82d187a9"
+      sha256 "5bb979d15b9a701502f544c466eae604556af3648a056de4145cb70f902a4973"
     end
     on_intel do
       url "https://github.com/samuelb/somad/releases/download/v#{version}/soma_linux_amd64"
-      sha256 "267f003a2f8026bc3f456ebf31d3681c98e66d8b6c4d7a6c1eb8f4c193e43048"
+      sha256 "866d5589a2605c99611a8ee05196f2ba6ca7dea7fc3a03c82bd4ba4c15287fa2"
     end
   end
 
